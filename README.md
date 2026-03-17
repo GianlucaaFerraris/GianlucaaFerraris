@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f2e,100:0f3460&height=200&section=header&text=Gianluca%20Ferraris&fontSize=52&fontColor=58a6ff&fontAlignY=38&desc=Robotics%20%26%20Edge%20AI%20Engineer&descAlignY=58&descColor=8b949e&animation=fadeIn" width="100%"/>
+[![Header](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=36&pause=99999&color=58A6FF&center=true&vCenter=true&width=600&height=80&lines=Gianluca+Ferraris)](https://github.com/GianlucaaFerraris)
+[![Subtitle](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=18&pause=99999&color=8b949e&center=true&vCenter=true&width=600&height=40&lines=Robotics+%26+Edge+AI+Engineer)](https://github.com/GianlucaaFerraris)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+autonomous+systems+that+think+at+the+edge;LLMs+%2B+ROS2+%2B+Embedded+Hardware;Computer+Engineering+%40+UNC+Córdoba%2C+Argentina;From+satellites+to+single-board+computers)](https://github.com/GianlucaaFerraris)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+autonomous+systems+that+think+at+the+edge;LLMs+%2B+ROS2+%2B+Embedded+Hardware;Computer+Engineering+%40+UNC+Córdoba%2C+Argentina;From+satellites+to+single-board+computers)](https://github.com/GianlucaaFerraris)
 
 </div>
 
